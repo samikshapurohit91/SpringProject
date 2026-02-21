@@ -1,0 +1,9 @@
+<beans>
+
+<bean id = "football" class ="com.academy.springframeworkxmlapplication.Football" 
+init-method= "init" destroy-method="destroy">
+<property name="pass" value="Passing Variable "/>
+
+</bean>
+
+</beans>
